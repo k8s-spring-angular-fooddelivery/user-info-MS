@@ -15,7 +15,7 @@ import com.masenjo.userinfo.dto.UserDto;
 import com.masenjo.userinfo.service.UserService;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:4200")
+@CrossOrigin(origins = "http://k8s-default-awsingre-9aa4c55379-1495487178.eu-west-2.elb.amazonaws.com")
 @RequestMapping("/user")
 public class UserController {
 
